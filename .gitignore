@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage/
+*.lcov
+
+# Build outputs
+build/
+dist/
+.out/
+.cache/
+.tmp/
+tmp/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Sequelize CLI artifacts
+.sequelize/
+
+# Misc
+*.tgz
+*.zip
