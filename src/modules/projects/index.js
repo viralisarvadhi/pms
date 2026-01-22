@@ -1,0 +1,2 @@
+// Projects module
+module.exports = {};

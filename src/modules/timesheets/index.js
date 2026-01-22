@@ -1,0 +1,2 @@
+// Timesheets module
+module.exports = {};
